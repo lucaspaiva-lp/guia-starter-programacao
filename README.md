@@ -21,16 +21,19 @@
 Você pode seguir modelos de cursos em geral, de diferentes categorias, desde os mais acessíveis até os mais avançados. Tudo depende muito do seu objetivo. Não são faculdades de ensino superior, mas plataformas com cursos que variam de valor, sendo alguns até gratuitos dependendo do que for buscado. **(Alguns oferecem certificação gratuita; em outros, é necessário pagar pelo certificado).**
 
 - **[Alura](https://www.alura.com.br/)**
-> A Alura é muito boa no geral, segue o mesmo esquema da EBAC e da Rocketseat, possuindo grande referência no mercado e um excelente *networking* interno. Porém, vale mais para quem tem condições de investir, pois existem outros modelos no mercado que, em termos de ensino, também entregam muito por um valor menor.
+  > A Alura é muito boa no geral, segue o mesmo esquema da EBAC e da Rocketseat, possuindo grande referência no mercado e um excelente *networking* interno. Porém, vale mais para quem tem condições de investir, pois existem outros modelos no mercado que em termos de ensino, também entregam muito por menos.
 
-- **[Rocketseat](https://app.rocketseat.com.br)** > Oferece muitos eventos com cursos gratuitos, *workshops* e afins. A comunidade do Discord é bem receptiva. Também conta com modelos pagos completos para quem tiver maior interesse de se aprofundar.
+- **[Rocketseat](https://app.rocketseat.com.br)**
+  > Tem muito evento com cursos gratuitos, workshop e afins. A comunidade do discord é bem receptiva. E tem modelos pagos para os que tiverem muito interesse.
 
-- **[Udemy](https://www.udemy.com/)** > É onde se encontra o melhor custo-benefício. Os certificados não têm um peso gigantesco no currículo, porém, em épocas de promoção, a maioria dos cursos sai por R$ 39,90. Possui uma gama infinita de conteúdos para as mais diversas linguagens.
+- **[Udemy](https://www.udemy.com/)**
+  > Aqui é onde se tem mais custo-benefício, não são certificados de referência. Porém, com promoção a maioria dos cursos fica por R$ 39,99 e tem uma gama infinita de conteúdos para diferentes linguagens.
 
-- **[HarvardX](https://pll.harvard.edu/catalog/free)** > Os cursos da HarvardX seguem um modelo onde você pode estudar **DE GRAÇA**, porém a emissão do certificado final é paga. NÃO se prenda apenas à certificação em si (embora seja importante). O modelo de ensino do CS50 de Harvard é altamente aprovado pela academia internacional e é uma grande referência. Portanto, mesmo que não tenha condições de arcar com o custo do documento, vale muito a pena fazer o curso para aprender de verdade, entender os mecanismos das linguagens e aprimorar a lógica de forma mais assertiva. **(Vale lembrar que alguns possuem legenda em PT-BR, caso você não domine o inglês).**
+- **[HarvardX](https://pll.harvard.edu/catalog/free)**
+  > Os cursos do HarvardX seguem um modelo onde você pode estudar **DE GRAÇA**, porém a emissão do certificado final é paga. NÃO se prenda muito à certificação em si, é importante sim. Porém os modelos de ensino do CS50 de HarvardX são muito aprovados pela academia internacional, sendo referência. Então mesmo que não tenhas condição de arcar com o custo do documento, vale muito fazer o curso para aprender mesmo e entender os mecanismos que alguns trazem sobre utilização de ferramenta, linguagem e uso da lógica de forma mais assertiva. **(Vale lembrar que alguns têm legenda em PT-BR caso não desenrole o inglês)**.
 
 - **[EBAC](https://ebaconline.com.br/)**
-> Oferece *workshops*, apesar de terem reduzido a frequência nos últimos anos. É uma ótima forma de ter acesso a conteúdos alinhados com o mercado. Para quem está começando, é bom para se acostumar com as linguagens e ter contato (mesmo que em vídeo) com outros profissionais da área. A EBAC não é focada exclusivamente em T.I., mas possui uma vertente muito forte em Tecnologia.
+  > Tem workshop, apesar de terem reduzido bastante nos últimos anos. É uma forma de ter acesso a conteúdos de mercado. Para quem está começando é bom para se acostumar com linguagem e ter contato em vídeo com outros profissionais da área. Não é específico de T.I em si a EBAC, mas tem uma vertente boa em Tecnologia.
 
 ---
 
